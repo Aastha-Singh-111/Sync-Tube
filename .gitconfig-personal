@@ -1,0 +1,14 @@
+[user]
+        name = Aastha Singh Sachan
+        email = aasthasinghclg4@gmail.com
+[alias]
+        co = checkout
+        br = branch
+        ci = commit
+        st = status
+        df = diff
+        g = git
+        gpoh = git push origin head
+        gpom = git pull origin master
+[merge]
+        ff = false
